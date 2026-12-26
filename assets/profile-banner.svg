@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Pranshu — Python, Rust, Data and Automation</title>
+  <desc id="desc">Dark teal profile banner with a radar illustration and the text: Hello, I'm Pranshu, @pranshu943146, Python · Rust · Data &amp; Automation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07110f"/>
+      <stop offset="0.55" stop-color="#0a1b17"/>
+      <stop offset="1" stop-color="#102c25"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#2dd4bf" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="60" y1="105" x2="440" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4fffc"/>
+      <stop offset="0.6" stop-color="#b9fbf2"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="1062" y1="150" x2="1164" y2="91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#94c5b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="300" rx="24" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="298.5" rx="23.25" fill="none" stroke="#1e4a43" stroke-width="1.5"/>
+
+  <!-- Radar illustration -->
+  <g>
+    <circle cx="1062" cy="150" r="142" fill="url(#halo)"/>
+    <g fill="none" stroke="#1e4a43" stroke-width="1.4">
+      <circle cx="1062" cy="150" r="118"/>
+      <circle cx="1062" cy="150" r="88" stroke="#1b433c" stroke-dasharray="3 7"/>
+      <circle cx="1062" cy="150" r="58" stroke="#1a403a"/>
+      <circle cx="1062" cy="150" r="28" stroke="#1a403a"/>
+    </g>
+    <g stroke="#173d37" stroke-width="1.2">
+      <path d="M944 150H1180"/>
+      <path d="M1062 32V268"/>
+      <path d="M979 67L1145 233" stroke="#14362f" stroke-dasharray="3 7"/>
+      <path d="M1145 67L979 233" stroke="#14362f" stroke-dasharray="3 7"/>
+    </g>
+    <!-- sweep -->
+    <path d="M1062 150 L1062 32 A118 118 0 0 1 1164 91 Z" fill="url(#sweep)"/>
+    <path d="M1062 150 L1062 32" stroke="#5eead4" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+    <!-- blips -->
+    <circle cx="1112" cy="96" r="11" fill="none" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1.4"/>
+    <circle cx="1112" cy="96" r="5" fill="#fbbf24"/>
+    <circle cx="988" cy="124" r="9" fill="none" stroke="#2dd4bf" stroke-opacity="0.3" stroke-width="1.4"/>
+    <circle cx="988" cy="124" r="4" fill="#2dd4bf"/>
+    <circle cx="1102" cy="206" r="3.5" fill="#2dd4bf" opacity="0.9"/>
+    <circle cx="1008" cy="196" r="3" fill="#94a3b8" opacity="0.65"/>
+    <circle cx="1062" cy="150" r="4.5" fill="#e8f3ef"/>
+  </g>
+
+  <!-- Copy -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <rect x="64" y="71" width="26" height="2" rx="1" fill="#2dd4bf"/>
+    <text x="102" y="78" font-size="13" font-weight="700" letter-spacing="4.5" fill="#5eead4">HELLO, I'M</text>
+    <text x="60" y="164" font-size="80" font-weight="800" letter-spacing="-2" fill="url(#titleGrad)">PRANSHU</text>
+    <text x="64" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#2dd4bf">@pranshu943146</text>
+    <text x="64" y="240" font-size="22" font-weight="600" fill="#cfe1db">Python · Rust · Data &amp; Automation</text>
+    <text x="64" y="268" font-size="10.5" font-weight="700" letter-spacing="2.6" fill="#7f9a91">OPEN SOURCE · MARKET DATA · AUTOMATION</text>
+  </g>
+</svg>
